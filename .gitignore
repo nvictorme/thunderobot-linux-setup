@@ -1,0 +1,20 @@
+# Local ACPI dumps (machine-specific BIOS tables)
+acpi-dump/
+
+# Kernel module build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+.*.cmd
+*.symvers
+*.order
+.tmp_versions/
+.cache.mk
+
+# Editor / OS clutter
+*~
+*.swp
+.DS_Store
